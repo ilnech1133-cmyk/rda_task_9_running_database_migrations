@@ -1,5 +1,5 @@
 #! /bin/bash
-
+set -e
 ### This script is used to run end-to-end testing of the schema migrations, developed in this task. 
 
 ### Initial setup phase
